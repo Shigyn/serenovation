@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SE Rénovation/Neuf et SE Ramonage à Ingwiller (67)</title>
+<meta name="description" content="SE Rénovation/Neuf et SE Ramonage à Ingwiller : placo, peinture, sols, menuiserie, cuisine, salle de bain et ramonage. Bas-Rhin et Moselle, devis gratuit.">
+<meta property="og:title" content="SE Rénovation/Neuf et SE Ramonage, Ingwiller">
+<meta property="og:description" content="Rénovation intérieure et ramonage, Bas-Rhin et Moselle. Devis gratuit.">
+<meta property="og:image" content="https://shigyn.github.io/serenovation/photos/partage.jpg">
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"SE Rénovation/Neuf et SE Ramonage","telephone":"+33605523643","image":"https://shigyn.github.io/serenovation/photos/partage.jpg","address":{"@type":"PostalAddress","addressLocality":"Ingwiller","postalCode":"67340","addressCountry":"FR"},"areaServed":["Bas-Rhin","Moselle"]}
+</script>
+</head>
+<body>
+<header class="tete">
+  <a class="marque" href="#haut">SE <span>Ingwiller</span></a>
+  <nav aria-label="Menu"><a href="#renovation">Rénovation</a><a href="#ramonage">Ramonage</a><a href="#devis">Devis gratuit</a></nav>
+  <a class="tel" href="tel:+33605523643">06 05 52 36 43</a>
+</header>
+<main id="haut">
+  <section class="duo" aria-label="Les deux activités">
+    <canvas id="feu" aria-hidden="true"></canvas>
+    <h1>On rénove la maison. On&nbsp;ramone la&nbsp;cheminée.</h1>
+    <a class="moitie bleu" href="#renovation"><img src="photos/logo-renovation.webp" width="835" height="835" alt="SE Rénovation/Neuf, rénovation et aménagement"><span>Voir la rénovation</span></a>
+    <a class="moitie orange" href="#ramonage"><img src="photos/logo-ramonage.webp" width="835" height="835" alt="SE Ramonage"><span>Voir le ramonage</span></a>
+  </section>
+
+  <section class="renovation" id="renovation" aria-labelledby="t-reno">
+    <div class="enveloppe">
+      <h2 id="t-reno">Rénovation et aménagement, du placo à la cuisine posée.</h2>
+      <div class="photos"><img src="photos/artisan.jpg" width="1200" height="760" alt="Artisan qui coupe une pièce de bois sur un chantier intérieur" loading="lazy"><img src="photos/bain.jpg" width="800" height="1000" alt="Salle de bain grise rénovée, baignoire îlot" loading="lazy"><img src="photos/cuisine.jpg" width="1200" height="760" alt="Cuisine blanche et noire avec îlot" loading="lazy"></div>
+      <dl class="metiers">
+        <div><dt>Placo</dt><dd>Cloisons, faux plafonds, isolation</dd></div>
+        <div><dt>Peinture</dt><dd>Murs, plafonds, finitions</dd></div>
+        <div><dt>Murs et sols</dt><dd>Carrelage, papier peint</dd></div>
+        <div><dt>Parquet</dt><dd>Pose, rénovation, finition</dd></div>
+        <div><dt>Menuiserie</dt><dd>Portes, fenêtres, aménagements</dd></div>
+        <div><dt>Aménagement intérieur</dt><dd>Dressing, cuisine, salle de bain</dd></div>
+      </dl>
+      <p class="garantie">Travaux couverts par la garantie décennale.</p>
+    </div>
+  </section>
+
+  <section class="ramonage" id="ramonage" aria-labelledby="t-ramo">
+    <div class="enveloppe ramo-grille">
+      <div>
+        <h2 id="t-ramo">Votre dernier ramonage, c'était quand&nbsp;?</h2>
+        <label class="reglage" for="mois"><span>Il y a</span><output id="valeur" for="mois"></output></label>
+        <input id="mois" type="range" min="0" max="36" step="1" value="14">
+        <p class="verdict" id="verdict" aria-live="polite"></p>
+        <a class="btn" href="#devis" id="vers-ramonage">Demander un ramonage</a>
+      </div>
+      <svg id="conduit" viewBox="0 0 520 620" role="img" aria-label="Conduit de cheminée vu en coupe, la suie s'épaissit avec le temps"></svg>
+    </div>
+  </section>
+
+  <section class="devis" id="devis" aria-labelledby="t-devis">
+    <div class="enveloppe devis-grille">
+      <div>
+        <h2 id="t-devis">Le devis est gratuit.</h2>
+        <p>On intervient dans le Bas-Rhin, la Moselle et aux alentours, depuis Ingwiller.</p>
+        <a class="grand-tel" href="tel:+33605523643">06 05 52 36 43</a>
+      </div>
+      <form id="formulaire" novalidate>
+        <fieldset><legend>C'est pour</legend><label><input type="radio" name="type" value="Rénovation" checked><span>Une rénovation</span></label><label><input type="radio" name="type" value="Ramonage"><span>Un ramonage</span></label></fieldset>
+        <label><b>Nom</b><input name="nom" autocomplete="name"></label>
+        <label><b>Téléphone</b><input name="tel" type="tel" autocomplete="tel"></label>
+        <label class="large"><b>Votre besoin</b><textarea name="message" rows="4" placeholder="Ex. : salle de bain à refaire, 6 m², à Bouxwiller"></textarea></label>
+        <button class="btn" type="submit">Envoyer ma demande</button>
+        <p class="retour" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="enveloppe"><p><b>SE Rénovation/Neuf et SE Ramonage</b>, Ingwiller (67)</p><p>Aperçu du site, photos d'exemple</p></div></footer>
+<a class="appel" href="tel:+33605523643">Appeler le 06 05 52 36 43</a>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
