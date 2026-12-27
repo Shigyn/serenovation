@@ -78,4 +78,15 @@
     retour.textContent = "C'est un aperçu : sur le vrai site, la demande arrivera directement chez SE.";
     form.reset();
   });
+
+  const boite = document.getElementById('avis-boite'), avis = document.getElementById('avis-form'), mot = avis.querySelector('.retour');
+  document.getElementById('ouvrir-avis').addEventListener('click', () => boite.showModal());
+  avis.querySelector('.fermer').addEventListener('click', () => boite.close());
+  boite.addEventListener('click', (ev) => { if (ev.target === boite) boite.close(); });
+  avis.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    if (!avis.querySelector('[name=note]:checked') || !avis.prenom.value.trim() || !avis.texte.value.trim()) { mot.textContent = 'Choisissez une note, puis indiquez votre prénom et votre avis.'; return; }
+    avis.reset();
+    mot.textContent = "C'est un aperçu : sur le vrai site, Éric reçoit l'avis et le publie s'il est d'accord.";
+  });
 })();

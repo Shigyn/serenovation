@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#07080c">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"SE Rénovation/Neuf et SE Ramonage","telephone":"+33605523643","image":"https://shigyn.github.io/serenovation/photos/partage.jpg","address":{"@type":"PostalAddress","addressLocality":"Ingwiller","postalCode":"67340","addressCountry":"FR"},"areaServed":["Bas-Rhin","Moselle"]}
 </script>
@@ -63,10 +63,21 @@
 
   <section class="avis" aria-labelledby="t-avis">
     <div class="enveloppe avis-grille">
-      <h2 id="t-avis">Ce qu'on dit d'Éric.</h2>
+      <div><h2 id="t-avis">Ce qu'on dit d'Éric.</h2><button class="btn" type="button" id="ouvrir-avis">Laisser un avis</button></div>
       <figure><p class="note"><b>5/5</b></p><blockquote>«&nbsp;Très sympathique et ponctuel&nbsp;»</blockquote><figcaption>Un client, octobre 2023<span>Aménagement du jardin</span></figcaption></figure>
       <figure><p class="note"><b>5/5</b></p><blockquote>«&nbsp;[…] Très gentil et compréhensif. M'a conseillé un proche pour ma prestation. Merci encore :)&nbsp;»</blockquote><figcaption>Cathia K., octobre 2023<span>Demande de rénovation</span></figcaption></figure>
     </div>
+    <dialog id="avis-boite" aria-labelledby="t-boite">
+      <form id="avis-form" novalidate>
+        <h2 id="t-boite">Votre avis</h2>
+        <fieldset><legend>Votre note</legend><label><input type="radio" name="note" value="1"><span>1</span></label><label><input type="radio" name="note" value="2"><span>2</span></label><label><input type="radio" name="note" value="3"><span>3</span></label><label><input type="radio" name="note" value="4"><span>4</span></label><label><input type="radio" name="note" value="5"><span>5</span></label><small>5 = très content</small></fieldset>
+        <label><b>Prénom</b><input name="prenom" autocomplete="given-name"></label>
+        <label><b>Ville</b><input name="ville" autocomplete="address-level2"></label>
+        <label class="large"><b>Les travaux et votre avis</b><textarea name="texte" rows="4"></textarea></label>
+        <p class="retour" role="status" aria-live="polite">Éric lit chaque avis avant qu'il s'affiche.</p>
+        <div class="large boutons"><button class="btn" type="submit">Envoyer mon avis</button><button class="fermer" type="button">Fermer</button></div>
+      </form>
+    </dialog>
   </section>
 
   <section class="devis" id="devis" aria-labelledby="t-devis">
@@ -90,6 +101,6 @@
 </main>
 <footer><div class="enveloppe"><p><b>SE Rénovation/Neuf et SE Ramonage</b>, Ingwiller (67)</p><p>Aperçu du site, photos d'exemple</p></div></footer>
 <a class="appel" href="tel:+33605523643">Appeler le 06 05 52 36 43</a>
-<script src="app.js?v=1" defer></script>
+<script src="app.js?v=2" defer></script>
 </body>
 </html>
